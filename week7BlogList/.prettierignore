@@ -1,0 +1,9 @@
+# Auto-ignored by default, but you can add more
+node_modules/**
+
+# Custom skips
+dist/**
+build/**
+*.min.js
+coverage/**
+# Or specific files: my-vendor-script.js
